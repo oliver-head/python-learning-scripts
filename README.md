@@ -11,3 +11,11 @@ python3 credit_card_checker.py
 ```
 
 A passing checksum doesn't mean the card exists or is active. This script can't verify a CVV or check with a bank.
+
+## Pokemon lookup
+
+Enter a Pokemon's name or number to see its type, abilities, height and weight. Uses the free [PokeAPI](https://pokeapi.co/) and needs an internet connection.
+
+```bash
+python3 pokemon_lookup.py
+```
